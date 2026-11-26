@@ -7,6 +7,12 @@ This project analyses supply chain and logistics performance using the DataCo SM
 
 The project follows an end-to-end analytics workflow, covering data cleaning, transformation, data modelling, DAX measure development and interactive dashboard design using Power BI.
 
+## Power BI Dashboard
+
+**[Download the Interactive Power BI Report (.pbix) – Version 1.0](https://github.com/niharikachakraborty007/End-to-End-Supply-Chain-Logistics-Performance-Analytics/releases/tag/v1.0)**
+
+Download the report, open it using Power BI Desktop, and explore the four interactive dashboard pages.
+
 ## Business Objectives
 
 - Monitor overall sales, profit and order performance.
