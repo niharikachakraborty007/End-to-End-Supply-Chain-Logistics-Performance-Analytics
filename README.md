@@ -128,13 +128,27 @@ Includes:
 - Top 10 Customers by Sales
 - Sales Contribution by Region
 
+## Dashboard Preview
+
+### Executive Overview
+![Executive Overview](images/01-executive-overview.png)
+
+### Delivery & Logistics Performance
+![Delivery and Logistics Performance](images/02-delivery-logistics.png)
+
+### Product & Category Analytics
+![Product and Category Analytics](images/03-product-category.png)
+
+### Geographical & Customer Analytics
+![Geographical and Customer Analytics](images/04-geographical-customer.png)
+
 ## Key Analytical Findings
 
 - Late delivery accounts for approximately 54.83% of order-item records.
 - The explicitly recorded on-time delivery rate is approximately 17.84%.
 - Average actual delivery time is approximately 3.50 days.
 - The difference between average actual and scheduled shipping time is approximately 0.57 days.
-- Consumer customers contribute approximately 51.89% of the customer-segment sales distribution.
+- The Consumer segment represents approximately 51.89% of the distribution shown in the Customer Segment Distribution visual.
 - The high-risk order measure identifies 36,048 distinct orders.
 
 ## Interactivity and Reporting Features
@@ -142,9 +156,21 @@ Includes:
 - Synchronized year slicers across dashboard pages.
 - Product category filtering.
 - Cross-filtering between visualisations.
-- Drill-free navigation across four analytical pages.
+- Four interactive analytical pages with synchronized slicers and cross-filtering.
 - KPI cards and contextual tooltips.
 - Top N analysis for products, categories, countries and customers.
+
+## Dataset Attribution
+
+This project uses the DataCo SMART Supply Chain dataset.
+
+**Original publication:** Fabian Constante, Fernando Silva and António Pereira (2019).
+
+**Source:** [Mendeley Data – DataCo SMART Supply Chain for Big Data Analysis](https://data.mendeley.com/datasets/8gx2fvg2k6/5)
+
+**DOI:** 10.17632/8gx2fvg2k6.5
+
+The dataset is credited to its original publishers. All data preparation, modelling, DAX calculations and dashboard development in this project were performed as part of this independent analytics project.
 
 ## Project Outcome
 
